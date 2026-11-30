@@ -1,4 +1,4 @@
-# 3000-Solved-MCQ-
+# 3000-Solved-MCQ- Live demo: https://sushant8887.github.io/3000-Solved-MCQ-/
 # Competitive Exam Question Bank
 
 2,999 multiple-choice questions with the correct answer shown below each one. No "Show Answer" button, just scroll and revise.
